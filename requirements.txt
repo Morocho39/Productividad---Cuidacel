@@ -1,1 +1,20 @@
-openai>=1.0.0
+Name:Oliver Moreno-Cuidacel Sueroterapia
+X handle: @Cuidacel
+Category: Creator
+
+What are you building with Grok?
+
+I'm a professional nurse in Cali, Colombia, specialized in bioregulatory and orthomolecular medicine, IV therapy, homeopathy, and aesthetic treatments. I run a solo home-visit practice and use Grok as my primary work tool every day.
+
+Concretely, I use it to research medical topics from primary sources, draft and publish educational X Articles on health and physiopathology, script short-form educational videos for Instagram and X, design patient-education materials, and build automation workflows that connect research, editing, and multi-platform publishing through tools like Publer and Google Drive.
+
+I'm also developing original board games that combine emotional education, pedagogy, and spiritual healing as a complement to clinical sessions with families.
+
+Links:
+
+X profile: [x.com/Cuidacel](https://x.com/Cuidacel)
+First published medicine guide Article (October 2026)
+Sample educational posts on sueroterapia and organ physiopathology
+GitHub: None yet — my work is content, clinical protocols, and workflow systems rather than code. I'm exploring Grok Build and the API to start prototyping simple tools for patient education and content pipelines.
+
+Why Ultra matters for me: My current Premium plan runs out mid-week during heavy research and video-production days. Ultra's 50x pool would let me run longer research sessions, generate video assets, and test automations without hitting limits — directly improving the quality and frequency of health education I publish for Spanish-speaking audiences.
